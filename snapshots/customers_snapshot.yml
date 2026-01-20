@@ -1,0 +1,9 @@
+snapshots:
+  - name: costumers_snapshot
+    relation: source('ecomm', 'customers')
+    description: Customer table snapshot
+    config:
+      schema: snapshots
+      strategy: check
+      unique_key: id
+      check_cols: all
